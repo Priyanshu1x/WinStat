@@ -58,13 +58,14 @@ The final application uses Logistic Regression with a Scikit-learn Pipeline.
 ## Project Structure
 
 ```text
-ODI-Cricket-Win-Predictor/
+winstat/
 │
 ├── app.py
 ├── winstat.ipynb
 ├── odi_win_predictor.pkl
-├── .gitignore
-└── README.md
+├── requirements.txt
+├── README.md
+└── .gitignore
 ```
 
 The raw CSV dataset is kept locally and is not included in the repository.
@@ -111,4 +112,4 @@ The original ODI ball-by-ball dataset is not included in this repository. It is 
 
 ---
 
-**Built with Python and Machine Learning. 🏏**
+**Built with Python and Machine Learning.**
